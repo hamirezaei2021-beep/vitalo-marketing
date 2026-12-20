@@ -1,0 +1,2 @@
+supplements-stock.jpg: Unsplash stock photo, image ID photo-1587854692152-cbe660dbde88.
+The photo is used under the Unsplash License: https://unsplash.com/license
